@@ -1,0 +1,2 @@
+# Power Supply Calculator Suite
+# Pure Python 3 standard library - Zero external pip dependencies required

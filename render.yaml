@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: power-supply-calculator
+    env: python
+    buildCommand: ""
+    startCommand: python3 web_app.py
+    plan: free
