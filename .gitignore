@@ -1,9 +1,4 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
-
-# OS artifacts
+ # OS artifacts
 .DS_Store
 .DS_Store?
 ._*
@@ -17,3 +12,17 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
+
+# Local SQLite database & runtime data
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Node (if any tooling is added locally)
+node_modules/
+
+# Reference datasheets & workbooks (kept locally, not published)
+*.pdf
+*.xlsx
+_site/
